@@ -58,3 +58,13 @@ The application allows users to upload chest X-ray images and view predicted cla
 
 ### Disclaimer
 This project is intended solely for academic and research purposes. It is not clinically validated and must not be used for medical diagnosis or treatment decisions.
+
+## Trained Model
+
+The trained CNN model is available on Google Drive:
+
+[Download pneumonia_cnn_augmented.keras](https://drive.google.com/file/d/1VBMhxr5fUXzzaxKPeWwMZ7N7z-ZolU2x/view?usp=sharing)
+
+To run the application locally, download the model and place it in the same directory as `app.py`.
+
+**Note:** This project is for academic purposes only and is not intended for medical diagnosis.
